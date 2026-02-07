@@ -24,3 +24,4 @@ public class ejercicio_5 {
         sc.close();
     }   
 }
+//
